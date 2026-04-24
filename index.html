@@ -25,6 +25,7 @@
 
     html, body {
       height: 100%;
+      height: -webkit-fill-available;
       background: var(--bg);
       color: var(--text);
       font-family: 'DM Sans', sans-serif;
@@ -50,11 +51,13 @@
       position: relative;
       z-index: 1;
       height: 100vh;
+      height: -webkit-fill-available;
       display: flex;
       flex-direction: column;
       max-width: 780px;
       margin: 0 auto;
       padding: 0 16px;
+      padding-bottom: env(safe-area-inset-bottom);
     }
 
     /* Header */
